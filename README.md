@@ -1,5 +1,6 @@
-
-
+  <div align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&pause=1000&color=D43A30&width=435&lines=%EA%9C%B1%C9%AA%C9%A2%C9%B4+%E1%B4%80%E1%B4%9B%E1%B4%80%CA%99%E1%B4%8F%E1%B4%8F%E1%B4%8B+%E1%B4%8D%E1%B4%80%E1%B4%8B%E1%B4%87%EA%9C%B1+%E1%B4%8D%E1%B4%87+%CA%9C%E1%B4%80%E1%B4%98%E1%B4%98%CA%8F+%E0%AB%AE%E2%82%8D+%C2%B4+%EA%92%B3+%60%E2%82%8E%E1%83%90" alt="Typing SVG" /></a>
+    
   <div align="center">
  <a href="https://colormytree.me/2026/01KCDM56AFJJW6VQPRG8VV3KZF"> sign christmas Tree </a>
 
