@@ -14,3 +14,7 @@
 
 <p align="center">
 <img width="1200" height="491" alt="image" src="https://github.com/user-attachments/assets/5ecd015b-c765-4c70-bb9c-6cf779732bd0" />
+
+
+<p align="right">
+( •̯́ ₃ •̯̀) ᴊᴜꜱᴛ ᴀɴᴏᴛʜᴇʀ ᴀᴄᴄᴏᴜɴᴛ ꜰᴏʀ ᴘᴛ
